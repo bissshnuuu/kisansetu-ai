@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Rajesh Kumar",
+    "location": "Uttar Pradesh",
+    "image": null,
+    "avatar": "RK",
+    "role": "Wheat & Rice Farmer",
+    "content": "KisanSetu AI identified a pest attack on my wheat crop within seconds. The treatment plan saved my entire 5-acre crop. I would have lost at least ₹50,000 without this early detection.",
+    "rating": 5,
+    "crop": "Wheat"
+  },
+  {
+    "id": 2,
+    "name": "Sunita Devi",
+    "location": "Maharashtra",
+    "image": null,
+    "avatar": "SD",
+    "role": "Vegetable Grower",
+    "content": "I was struggling with fertilizer selection for my tomato crop. The AI Copilot gave me a customized NPK recommendation based on my soil type. My yield increased by 30% this season!",
+    "rating": 5,
+    "crop": "Tomato"
+  },
+  {
+    "id": 3,
+    "name": "Amar Singh",
+    "location": "Punjab",
+    "image": null,
+    "avatar": "AS",
+    "role": "Rice Farmer",
+    "content": "The Government Scheme Assistant helped me find PM-KISAN and Fasal Bima schemes I was eligible for. I received ₹6,000 direct benefit and got my crops insured at minimal premium.",
+    "rating": 5,
+    "crop": "Rice"
+  },
+  {
+    "id": 4,
+    "name": "Lakshmi Reddy",
+    "location": "Andhra Pradesh",
+    "image": null,
+    "avatar": "LR",
+    "role": "Chilli Farmer",
+    "content": "Using the Disease Analyzer, I detected early blight in my chilli crop at an early stage. The treatment advice was precise and easy to follow. Highly recommended for all farmers.",
+    "rating": 4,
+    "crop": "Chilli"
+  },
+  {
+    "id": 5,
+    "name": "Mohammad Irfan",
+    "location": "Bihar",
+    "image": null,
+    "avatar": "MI",
+    "role": "Maize Farmer",
+    "content": "I am not very tech-savvy, but KisanSetu is so easy to use. I just upload a photo of my crop and get instant advice. It is like having an agricultural officer in my pocket.",
+    "rating": 5,
+    "crop": "Maize"
+  },
+  {
+    "id": 6,
+    "name": "Priya Sharma",
+    "location": "Rajasthan",
+    "image": null,
+    "avatar": "PS",
+    "role": "Organic Farmer",
+    "content": "The Knowledge Center guides on organic farming and the Paramparagat Krishi Vikas Yojana information helped me transition to organic farming successfully.",
+    "rating": 5,
+    "crop": "Mixed"
+  }
+]
